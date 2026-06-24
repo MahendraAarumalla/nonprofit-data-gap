@@ -1,0 +1,16 @@
+{
+  "day": 10,
+  "scheduled_date": "2026-07-10",
+  "status": "pending",
+  "title": "The Nonprofit Data Gap: what 10 days of reading found.",
+  "post_text": "",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day10/",
+  "image_path": "posts/images/day10.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day10of10"
+  ],
+  "verified_number": "",
+  "source_urls": [],
+  "note": "Awaiting verified data — post_text + image filled once findings.json verifies this day."
+}

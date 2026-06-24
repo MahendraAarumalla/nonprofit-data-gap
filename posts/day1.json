@@ -1,0 +1,17 @@
+{
+  "day": 1,
+  "scheduled_date": "2026-06-29",
+  "status": "pending",
+  "title": "Same mission. Half the budget.",
+  "post_text": "Same mission. Half the budget.\n\nFood charities in Memphis run on a median budget of $71,853.\nFor the exact same work, the national median is $154,667.\n\nThat's 46 cents on the dollar — same IRS category, same mission of feeding people, a fraction of the resources.\n\nThese aren't estimates. Every figure comes straight from public 990 tax filings. No organization names — just the numbers nonprofits report to the IRS, aggregated by region.\n\n---\n\nDay 1 of 10. For the next two weeks, public tax data answers one question: are mid-South nonprofits underfunded versus national peers doing identical work?\n\n→ Median operating budget: Memphis metro vs national\n→ Food category (NTEE K31), held constant\n→ Every number traces to a live ProPublica source\n\nIs it just food? Tomorrow we test the pattern across categories.\n\nFull interactive dashboard → link in first comment 👇\n\n#TheNonprofitDataGap #Day1of10 #NonprofitData #Philanthropy #DataScience #Memphis #AIforGood",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day1/\n\nData: ProPublica Nonprofit Explorer (public 990 filings). Mid-South = Memphis CSA core; national = a 400-filer sample. Methodology + sample sizes on the dashboard.",
+  "image_path": "posts/images/day1.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day1of10"
+  ],
+  "verified_number": "Mid-South median operating budget: $71,853 vs national $154,667 (46% of national)",
+  "source_urls": [
+    "https://projects.propublica.org/nonprofits/api/v2/search.json?ntee[id]=5"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "day": 8,
+  "scheduled_date": "2026-07-08",
+  "status": "pending",
+  "title": "The capacity gap is a people gap.",
+  "post_text": "",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day8/",
+  "image_path": "posts/images/day8.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day8of10"
+  ],
+  "verified_number": "",
+  "source_urls": [],
+  "note": "Awaiting verified data — post_text + image filled once findings.json verifies this day."
+}

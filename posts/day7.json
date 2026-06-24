@@ -1,0 +1,16 @@
+{
+  "day": 7,
+  "scheduled_date": "2026-07-07",
+  "status": "pending",
+  "title": "Even the money that's here is captured at the top.",
+  "post_text": "",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day7/",
+  "image_path": "posts/images/day7.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day7of10"
+  ],
+  "verified_number": "",
+  "source_urls": [],
+  "note": "Awaiting verified data — post_text + image filled once findings.json verifies this day."
+}

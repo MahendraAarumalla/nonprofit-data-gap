@@ -1,0 +1,16 @@
+{
+  "day": 5,
+  "scheduled_date": "2026-07-03",
+  "status": "pending",
+  "title": "The work is identical.",
+  "post_text": "",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day5/",
+  "image_path": "posts/images/day5.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day5of10"
+  ],
+  "verified_number": "",
+  "source_urls": [],
+  "note": "Awaiting verified data — post_text + image filled once findings.json verifies this day."
+}

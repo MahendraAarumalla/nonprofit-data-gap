@@ -1,0 +1,16 @@
+{
+  "day": 3,
+  "scheduled_date": "2026-07-01",
+  "status": "pending",
+  "title": "The money pools where the wealth already is.",
+  "post_text": "",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day3/",
+  "image_path": "posts/images/day3.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day3of10"
+  ],
+  "verified_number": "",
+  "source_urls": [],
+  "note": "Awaiting verified data — post_text + image filled once findings.json verifies this day."
+}

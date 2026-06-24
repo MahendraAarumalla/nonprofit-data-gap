@@ -1,0 +1,18 @@
+{
+  "day": 4,
+  "scheduled_date": "2026-07-02",
+  "status": "pending",
+  "title": "Public money doesn't close the gap.",
+  "post_text": "Public money doesn't close the gap. It mirrors it.\n\nFederal grant assistance to nonprofits in Tennessee, Arkansas and Mississippi: $141 per person.\nNationally: $217 per person.\n\nThe mid-South gets 65 cents on the dollar in federal grants — the same kind of shortfall private giving already leaves behind.\n\nFederal dollars follow population and funding formulas, not need. So the region that's short on private funding doesn't get made whole by public funding either.\n\nPulled from USASpending.gov (FY2024), normalized by 2020 Census population. Real obligations, no estimates, no organization names.\n\n---\n\nDay 4 of 10. Reading public tax and spending data to ask whether mid-South nonprofits are underfunded versus national peers.\n\n→ Federal grant $ per capita: TN, AR, MS vs national\n→ Nonprofit recipients only, FY2024\n→ Every number traces to a live USASpending source\n\nFull interactive dashboard → link in first comment 👇\n\n#TheNonprofitDataGap #Day4of10 #NonprofitData #PublicFunding #DataScience #Memphis",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day4/\n\nData: USASpending.gov federal grant obligations to nonprofit recipients (FY2024), per capita on 2020 Census population. Methodology on the dashboard.",
+  "image_path": "posts/images/day4.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day4of10"
+  ],
+  "verified_number": "TN/AR/MS federal grant assistance to nonprofits: $141/capita vs national $217/capita (FY2024) — 65% of the national rate.",
+  "source_urls": [
+    "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+    "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html"
+  ]
+}

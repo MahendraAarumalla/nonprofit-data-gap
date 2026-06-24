@@ -1,0 +1,16 @@
+{
+  "day": 2,
+  "scheduled_date": "2026-06-30",
+  "status": "pending",
+  "title": "It isn't one cause. It's the pattern.",
+  "post_text": "",
+  "first_comment": "Full interactive dashboard → https://mahendraaarumalla.github.io/nonprofit-data-gap/day2/",
+  "image_path": "posts/images/day2.png",
+  "hashtags": [
+    "#TheNonprofitDataGap",
+    "#Day2of10"
+  ],
+  "verified_number": "",
+  "source_urls": [],
+  "note": "Awaiting verified data — post_text + image filled once findings.json verifies this day."
+}
