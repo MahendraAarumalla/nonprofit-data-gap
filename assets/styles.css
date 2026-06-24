@@ -1,0 +1,139 @@
+/* ============================================================================
+   The Nonprofit Data Gap — shared design system
+   DM Serif Display (headers) + DM Sans (body) · teal #0F6E56 system
+   Load alongside the Google Fonts link in each day/index.html.
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --teal:     #0F6E56;
+  --teal-d:   #0A4F3E;
+  --teal-m:   #1A8C6A;
+  --teal-l:   #E8F5F0;
+  --forest:   #0D2B1F;   /* post-image / hero background */
+  --national: #94A3B8;   /* the "national / benchmark" comparison line */
+  --amber:    #D97706;
+  --amber-l:  #FFFBEB;
+  --text:     #0F172A;
+  --text-2:   #475569;
+  --text-3:   #94A3B8;
+  --border:   #E2E8F0;
+  --bg:       #FAFAF8;
+  --card:     #FFFFFF;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.07), 0 4px 12px rgba(0,0,0,.05);
+  --shadow-md: 0 4px 16px rgba(0,0,0,.09), 0 12px 40px rgba(0,0,0,.07);
+  --radius:   14px;
+  --maxw:     880px;
+  --ease:     cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 22px; }
+
+/* ── Hero / headline finding ─────────────────────────────────────────────── */
+.hero {
+  background: var(--forest);
+  color: #F4FBF8;
+  padding: 72px 0 64px;
+}
+.hero .eyebrow {
+  font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--teal-m); margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(30px, 5.2vw, 52px); line-height: 1.08; font-weight: 400;
+  letter-spacing: -0.5px;
+}
+.hero .lede { margin-top: 18px; font-size: clamp(16px,2.4vw,20px); color: #C9E3D9; max-width: 640px; }
+
+/* the single verified number, hero-sized */
+.bignum {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(48px, 11vw, 104px); line-height: 1; color: #fff; margin: 6px 0;
+}
+.bignum .unit { font-size: .42em; color: var(--teal-m); }
+
+/* ── Sections + cards ────────────────────────────────────────────────────── */
+section { padding: 48px 0; }
+.section-label {
+  font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--teal); margin-bottom: 10px;
+}
+h2 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(24px,3.4vw,34px); line-height: 1.15; letter-spacing: -0.3px; }
+h3 { font-size: 19px; font-weight: 600; margin-bottom: 4px; }
+p  { color: var(--text-2); }
+p + p { margin-top: 12px; }
+
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-sm); padding: 26px; margin-top: 22px;
+}
+.card.lg { box-shadow: var(--shadow-md); }
+
+/* ── Chart container + controls ──────────────────────────────────────────── */
+.chart-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+.chart-box  { position: relative; height: clamp(280px, 46vw, 420px); }
+.chart-box.tall { height: clamp(340px, 56vw, 520px); }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 16px; }
+.controls label { font-size: 13px; font-weight: 600; color: var(--text-2); }
+select {
+  font-family: inherit; font-size: 14px; font-weight: 500; color: var(--text);
+  padding: 9px 34px 9px 13px; border: 1px solid var(--border); border-radius: 9px;
+  background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23475569' stroke-width='2'%3E%3Cpath d='M3 4.5 6 7.5 9 4.5'/%3E%3C/svg%3E") no-repeat right 12px center;
+  -webkit-appearance: none; appearance: none; cursor: pointer; transition: border-color .15s var(--ease);
+}
+select:hover, select:focus { border-color: var(--teal); outline: none; }
+
+/* legend chips */
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+
+/* ── Source link (every chart) + methodology ─────────────────────────────── */
+.source {
+  margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border);
+  font-size: 12.5px; color: var(--text-3);
+}
+.source a { color: var(--teal); text-decoration: none; font-weight: 600; word-break: break-all; }
+.source a:hover { text-decoration: underline; }
+
+.method {
+  background: var(--teal-l); border-left: 3px solid var(--teal); border-radius: 0 10px 10px 0;
+  padding: 16px 18px; margin-top: 22px; font-size: 14px; color: var(--teal-d);
+}
+.method strong { color: var(--teal-d); }
+
+/* TODO / unverified banner — shown when a number couldn't be sourced */
+.todo {
+  background: var(--amber-l); border-left: 3px solid var(--amber); border-radius: 0 10px 10px 0;
+  padding: 16px 18px; margin-top: 22px; font-size: 14px; color: #7c4a06;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────────────── */
+footer { padding: 40px 0 64px; color: var(--text-3); font-size: 13px; text-align: center; border-top: 1px solid var(--border); margin-top: 32px; }
+footer a { color: var(--teal); text-decoration: none; }
+
+/* ── Scroll-reveal ───────────────────────────────────────────────────────── */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* ── Index / landing grid (Day 10) ──────────────────────────────────────── */
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(250px,1fr)); margin-top: 24px; }
+.daycard { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-sm); transition: transform .15s var(--ease), box-shadow .15s var(--ease); }
+.daycard:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.daycard .d { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); }
+.daycard h3 { margin-top: 6px; font-size: 16px; }
