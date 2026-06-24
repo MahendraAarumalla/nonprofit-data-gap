@@ -101,7 +101,7 @@ window.NDG = (function () {
         labels: cfg.labels,
         datasets: (cfg.series || []).map(s => ({
           label: s.label, data: s.data,
-          backgroundColor: s.color, borderRadius: 6, maxBarThickness: 64,
+          backgroundColor: s.colors || s.color, borderRadius: 6, maxBarThickness: 64,
         })),
       },
       options: {

@@ -9,3 +9,4 @@ venv/
 # bulky per-request API caches (consolidated files are kept for verification)
 data/raw/propublica/org/
 data/raw/propublica/search/
+.gstack/
