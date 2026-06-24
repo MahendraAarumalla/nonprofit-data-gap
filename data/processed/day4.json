@@ -1,0 +1,45 @@
+{
+  "day": 4,
+  "headline": "Public money doesn't close the gap.",
+  "bignum": "65%",
+  "bignum_label": "of the national federal-grant rate per capita (TN\u00b7AR\u00b7MS)",
+  "subhead": "TN/AR/MS federal grant assistance to nonprofits: $141/capita vs national $217/capita (FY2024) \u2014 65% of the national rate.",
+  "chart": {
+    "id": "day4-chart",
+    "type": "bar",
+    "labels": [
+      "TN",
+      "AR",
+      "MS",
+      "National"
+    ],
+    "series": [
+      {
+        "label": "Federal grant $ per capita (FY2024)",
+        "data": [
+          133.81,
+          95.4,
+          202.06,
+          216.71
+        ],
+        "colors": [
+          "#0F6E56",
+          "#0F6E56",
+          "#0F6E56",
+          "#94A3B8"
+        ]
+      }
+    ]
+  },
+  "source": [
+    {
+      "label": "USASpending.gov",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/"
+    },
+    {
+      "label": "U.S. Census Bureau 2020",
+      "url": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html"
+    }
+  ],
+  "method": "USASpending grant obligations (award types 02-05) to nonprofit recipients by recipient-location state, normalized by 2020 Census population."
+}

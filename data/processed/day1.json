@@ -1,0 +1,39 @@
+{
+  "day": 1,
+  "headline": "Same mission, half the budget.",
+  "bignum": "46%",
+  "bignum_label": "of the national median operating budget",
+  "subhead": "Median operating budget for Memphis-area K31 nonprofits is $71,853 \u2014 46% of the national $154,667.",
+  "chart": {
+    "id": "day1-chart",
+    "type": "bar",
+    "labels": [
+      "Mid-South metro",
+      "National"
+    ],
+    "series": [
+      {
+        "label": "Median operating budget",
+        "data": [
+          71853,
+          154667
+        ],
+        "colors": [
+          "#0F6E56",
+          "#94A3B8"
+        ]
+      }
+    ]
+  },
+  "source": [
+    {
+      "label": "ProPublica Nonprofit Explorer (990 Part I/IX)",
+      "url": "https://projects.propublica.org/nonprofits/api/v2/search.json?ntee[id]=5"
+    }
+  ],
+  "method": "Latest 990 operating budget per org; median within NTEE K31. Mid-South = Memphis CSA core; national = ProPublica sample (n=400). Real pulled filings only.",
+  "n": {
+    "mid_south": 8,
+    "national": 400
+  }
+}

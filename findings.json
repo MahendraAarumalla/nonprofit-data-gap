@@ -1,0 +1,105 @@
+{
+  "project": "The Nonprofit Data Gap",
+  "computed_at": "2026-06-23 23:54:09",
+  "geographies": {
+    "memphis_csa_pop": 1369023,
+    "south_region_pop": 126266107,
+    "national_pop": 331449281,
+    "population_source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html"
+  },
+  "days": {
+    "day1": {
+      "day": 1,
+      "title": "Same mission, half the budget",
+      "verified": true,
+      "metric": "median operating budget, NTEE K31",
+      "mid_south_median": 71853,
+      "national_median": 154667,
+      "ratio": 0.465,
+      "verified_number": "Mid-South median operating budget: $71,853 vs national $154,667 (46% of national)",
+      "n_mid_south": 8,
+      "n_national": 400,
+      "source_urls": [
+        "https://projects.propublica.org/nonprofits/api/v2/search.json?ntee[id]=5"
+      ],
+      "method": "Latest 990 operating budget per org; median within NTEE K31. Mid-South = Memphis CSA core; national = ProPublica sample (n=400). Real pulled filings only."
+    },
+    "day2": {
+      "day": 2,
+      "title": "It isn't one cause, it's the pattern",
+      "verified": false,
+      "todo": "Need >=2 categories pulled. Run pull_propublica.py for several NTEE groups.",
+      "source_hint": ""
+    },
+    "day3": {
+      "day": 3,
+      "title": "Money pools where wealth already is",
+      "verified": false,
+      "todo": "Candid/Foundation Directory foundation grants by region \u2014 likely needs an API key or manual CSV export. Flag if blocked; do not invent.",
+      "source_hint": ""
+    },
+    "day4": {
+      "day": 4,
+      "title": "Public money doesn't close the gap",
+      "verified": true,
+      "metric": "federal grant assistance $ per capita, FY2024",
+      "mid_south_per_capita": 140.52,
+      "national_per_capita": 216.71,
+      "per_state": {
+        "TN": 133.81,
+        "AR": 95.4,
+        "MS": 202.06
+      },
+      "ratio": 0.648,
+      "verified_number": "TN/AR/MS federal grant assistance to nonprofits: $141/capita vs national $217/capita (FY2024) \u2014 65% of the national rate.",
+      "nonprofit_only": true,
+      "source_urls": [
+        "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+        "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html"
+      ],
+      "method": "USASpending grant obligations (award types 02-05) to nonprofit recipients by recipient-location state, normalized by 2020 Census population."
+    },
+    "day5": {
+      "day": 5,
+      "title": "The work is identical",
+      "verified": false,
+      "todo": "Cluster 990 free-text (mission/Schedule O) into same-work groups; gap within clusters. Needs full-text pull. CLUSTERS ONLY, NO NAMES.",
+      "source_hint": ""
+    },
+    "day6": {
+      "day": 6,
+      "title": "Underfunded, then blamed for low overhead",
+      "verified": false,
+      "todo": "Program-expense/overhead ratios from 990 Part IX, same category+size. Compute from pulled financials (program svc exp / total exp).",
+      "source_hint": ""
+    },
+    "day7": {
+      "day": 7,
+      "title": "Even the money here is captured at the top",
+      "verified": false,
+      "todo": "Top-10 share of total sector revenue by state, by TYPE never named. Compute from ranked ProPublica revenue.",
+      "source_hint": ""
+    },
+    "day8": {
+      "day": 8,
+      "title": "The capacity gap is a people gap",
+      "verified": false,
+      "todo": "Staff counts + median exec comp (990 Part VII), aggregate medians only.",
+      "source_hint": ""
+    },
+    "day9": {
+      "day": 9,
+      "title": "And it's widening",
+      "verified": false,
+      "todo": "Multi-year revenue growth mid-South vs national by category (filings[] already cached).",
+      "source_hint": ""
+    },
+    "day10": {
+      "day": 10,
+      "title": "The Nonprofit Data Gap \u2014 synthesis",
+      "verified": false,
+      "todo": "Synthesis brief + index; compile once Days 1-9 verified.",
+      "source_hint": ""
+    }
+  }
+}
