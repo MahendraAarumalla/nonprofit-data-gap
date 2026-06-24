@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nonprofit Data Gap — using AI to read what nobody reads</title>
+  <meta name="description" content="10 days of public-data journalism on whether mid-South nonprofits are systematically underfunded versus national peers doing identical work. By Mahendra Aarumalla.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">The Nonprofit Data Gap · A 10-day series</div>
+      <h1>Using AI to read what nobody reads.</h1>
+      <p class="lede">Ten days of public-data journalism asking one question: are mid-South
+        nonprofits systematically underfunded versus national peers doing identical work?
+        Every figure traces to a live public source. No organization names. Economic-geography lens.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap reveal">
+      <div class="section-label">The argument</div>
+      <h2>The gap exists → it's everywhere → private money skips the region → public money
+        doesn't fix it → the work is provably identical → the trap that keeps them small →
+        and it's getting worse.</h2>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-label">The ten dashboards</div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <footer>
+    The Nonprofit Data Gap · by <a href="https://github.com/MahendraAarumalla">Mahendra Aarumalla</a> ·
+    Public data only · No organization names · Economic-geography lens ·
+    <a href="https://github.com/MahendraAarumalla/nonprofit-data-gap">Source + data</a>
+  </footer>
+
+  <script>
+    const TITLES = {
+      1: "Same mission. Half the budget.",
+      2: "It isn't one cause. It's the pattern.",
+      3: "The money pools where the wealth already is.",
+      4: "Public money doesn't close the gap.",
+      5: "The work is identical.",
+      6: "Underfunded, then blamed for low overhead.",
+      7: "Even the money that's here is captured at the top.",
+      8: "The capacity gap is a people gap.",
+      9: "And it's widening.",
+      10: "What 10 days of reading found.",
+    };
+    (async () => {
+      let days = {};
+      try { days = (await (await fetch('findings.json')).json()).days || {}; } catch (e) {}
+      const grid = document.getElementById('grid');
+      for (let i = 1; i <= 10; i++) {
+        const f = days['day' + i] || {};
+        const verified = f.verified;
+        const num = verified ? (f.verified_number || '') : 'In progress';
+        const a = document.createElement('a');
+        a.className = 'daycard';
+        a.href = 'day' + i + '/';
+        a.innerHTML =
+          `<div class="d">Day ${i} of 10${verified ? '' : ' · building'}</div>` +
+          `<h3>${TITLES[i]}</h3>` +
+          `<p style="font-size:13px;margin-top:8px;color:${verified ? 'var(--teal)' : 'var(--text-3)'}">${num}</p>`;
+        grid.appendChild(a);
+      }
+    })();
+  </script>
+</body>
+</html>

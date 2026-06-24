@@ -1,0 +1,4 @@
+[2026-06-24 05:01:33 UTC] === run — Chicago 2026-06-24 00:01 ===
+[2026-06-24 05:01:33 UTC] no pending post scheduled for today.
+[2026-06-24 05:01:33 UTC] === run — Chicago 2026-06-24 00:01 ===
+[2026-06-24 05:01:33 UTC] Day 1 not ready (post_text empty or image missing: posts/images/day1.png). Skipping safely.
